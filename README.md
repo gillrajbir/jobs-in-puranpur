@@ -1,6 +1,6 @@
 # Jobs in Puranpur
 
-Puranpur 262122 aur Pilibhit mein mahilaon ke liye naukriyan. Installable web app (PWA).
+Puranpur 262122 aur Pilibhit ki naukriyan. Installable web app (PWA).
 
 App created by Rajbir Singh Gill.
 
