@@ -92,6 +92,7 @@ h2{font-size:24px;margin:4px 0 12px;line-height:1.1}
 .box p{margin:0;font-size:15px}
 .box.red{border:2px solid var(--main)}
 .credit{text-align:center;font-size:14px;color:var(--soft);margin:24px 0 0}
+.visits{text-align:left;font-size:13px;color:var(--soft);margin:8px 0 0}.visits b{color:var(--ink)}
 .credit b,.credit a{color:var(--link)}.credit a{font-weight:700;text-decoration:none}
 nav{position:fixed;bottom:0;left:0;right:0;z-index:6;display:flex;justify-content:center;pointer-events:none}
 .tabs{pointer-events:auto;width:100%;max-width:560px;display:grid;grid-template-columns:repeat(3,1fr);background:var(--card);border-top:1px solid var(--line);
@@ -152,6 +153,7 @@ nav{position:fixed;bottom:0;left:0;right:0;z-index:6;display:flex;justify-conten
 <div class="box"><h3>Yeh app safe hai</h3><p>Is app mein koi login, form ya password nahi hai. Yeh aapse koi jaankari nahi leti aur kisi account se judi nahi hai.</p></div>
 </section>
 <p class="credit">App created by <b>Rajbir Singh Gill</b><br>Mobile: <a href="tel:+918956527662">+91 8956527662</a></p>
+<p class="visits" id="visits" hidden></p>
 </main>
 </div>
 
@@ -244,6 +246,8 @@ fetch('jobs.json',{cache:'no-store'}).then(r=>r.json()).then(d=>{
  store.set('pj-seen',[...new Set([...(seenBefore||[]),...data.jobs.map(j=>j.id)])]);
 }).catch(()=>{$('upd').textContent='List load nahi hui. Internet check karke reload kijiye.'});
 
+// Visit counter (GoatCounter public total)
+setTimeout(()=>fetch('https://jobsinpuranpur.goatcounter.com/counter/TOTAL.json').then(r=>r.ok?r.json():null).then(c=>{if(c&&c.count){const v=$('visits');v.textContent='Total visits: ';const b=document.createElement('b');b.textContent=String(c.count);v.append(b);v.hidden=false}}).catch(()=>{}),1500);
 // Install prompt
 if('serviceWorker' in navigator)navigator.serviceWorker.register('sw.js').catch(()=>{});
 const standalone=matchMedia('(display-mode: standalone)').matches||navigator.standalone;
