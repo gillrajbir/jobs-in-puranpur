@@ -7,7 +7,7 @@
   },
   {
    "date": "2026-12-20",
-   "text": "Second check with new keywords (Hindi and English, plus public Facebook/Instagram posts): 3 new jobs added, now 23 in total. Facebook pages block outside access, so posts there can't be read. Quikr ads skipped as likely fake. Evening check: 6 more jobs from Freshersworld, now 29 in total."
+   "text": "Second check with new keywords (Hindi and English, plus public Facebook/Instagram posts): 3 new jobs added, now 23 in total. Facebook pages block outside access, so posts there can't be read. Quikr ads skipped as likely fake. Evening check: 6 more jobs from Freshersworld, now 29 in total. Night check: 2 more from Job Hai, now 31 in total."
   }
  ],
  "jobs": [
@@ -559,6 +559,44 @@
    "verify": true,
    "source": "https://www.freshersworld.com/jobs-in-pilibhit/999903209036",
    "sourceName": "Freshersworld",
+   "firstSeen": "2026-12-20",
+   "lastSeen": "2026-12-20"
+  },
+  {
+   "id": "akhilesh-sales-gajraula",
+   "role": "Sales Executive",
+   "employer": "The Akhilesh Investment",
+   "place": "Gajraula Khurd",
+   "area": "Pilibhit",
+   "kind": "Private",
+   "salary": "₹8,000–14,000 a month",
+   "qual": "Graduate",
+   "apply": "Job Hai app",
+   "lastDate": "",
+   "status": "open",
+   "women": "Open to all",
+   "verify": false,
+   "source": "https://www.jobhai.com/jobs-in-pilibhit-for-female-ftypj",
+   "sourceName": "Job Hai",
+   "firstSeen": "2026-12-20",
+   "lastSeen": "2026-12-20"
+  },
+  {
+   "id": "freshduniya-fse-barkhera",
+   "role": "Field Sales Executive",
+   "employer": "Fresh Duniya Manpower",
+   "place": "Barkhera",
+   "area": "Pilibhit",
+   "kind": "Private",
+   "salary": "₹18,000–27,000 a month",
+   "qual": "10th pass",
+   "apply": "Job Hai app",
+   "lastDate": "",
+   "status": "open",
+   "women": "Open to all",
+   "verify": false,
+   "source": "https://www.jobhai.com/jobs-in-pilibhit-cty",
+   "sourceName": "Job Hai",
    "firstSeen": "2026-12-20",
    "lastSeen": "2026-12-20"
   }
