@@ -14,9 +14,9 @@
 <meta name="apple-mobile-web-app-capable" content="yes">
 <meta name="mobile-web-app-capable" content="yes">
 <meta name="apple-mobile-web-app-title" content="Puranpur Jobs">
-<meta name="description" content="Puranpur 262122 aur Pilibhit ki naukriyan. Har subah nayi jobs.">
+<meta name="description" content="Puranpur 262122 aur Pilibhit ki naukriyan. Har 4 ghante mein nayi jobs.">
 <meta property="og:title" content="Jobs in Puranpur">
-<meta property="og:description" content="पूरनपुर की नौकरियाँ. Har subah nayi jobs.">
+<meta property="og:description" content="पूरनपुर की नौकरियाँ. Har 4 ghante mein nayi jobs.">
 <meta property="og:image" content="thumb.png">
 <link rel="preconnect" href="https://fonts.googleapis.com">
 <link href="https://fonts.googleapis.com/css2?family=Mukta:wght@400;600;800&display=swap" rel="stylesheet">
@@ -141,7 +141,7 @@ nav{position:fixed;bottom:0;left:0;right:0;z-index:6;display:flex;justify-conten
 <section class="view" id="v-updates" hidden>
 <h2>Kya naya hai</h2>
 <ul class="log" id="log"></ul>
-<p class="credit">List har subah check hoti hai.</p>
+<p class="credit">List har 4 ghante mein check hoti hai.</p>
 </section>
 
 <section class="view" id="v-safety" hidden>
@@ -239,7 +239,7 @@ addEventListener('claude:export',e=>e.detail.setRows('#list',data.jobs.map(j=>({
 
 const f=store.get('pj-filters');if(f){area=f.area||'';womenOnly=!!f.womenOnly}
 chips();show(location.hash.slice(1));
-const APP_VERSION='6';
+const APP_VERSION='7';
 let loadedOnce=false;
 function load(){
  fetch('jobs.json?t='+Date.now(),{cache:'no-store'}).then(r=>r.json()).then(d=>{
