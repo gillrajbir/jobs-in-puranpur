@@ -239,17 +239,32 @@ addEventListener('claude:export',e=>e.detail.setRows('#list',data.jobs.map(j=>({
 
 const f=store.get('pj-filters');if(f){area=f.area||'';womenOnly=!!f.womenOnly}
 chips();show(location.hash.slice(1));
-fetch('jobs.json',{cache:'no-store'}).then(r=>r.json()).then(d=>{
- const cut=today();cut.setDate(cut.getDate()-90);
- d.jobs=(d.jobs||[]).filter(j=>{const f=day(j.firstSeen);return !f||f>=cut});
- data=d;seenBefore=store.get('pj-seen');head();draw();
- store.set('pj-seen',[...new Set([...(seenBefore||[]),...data.jobs.map(j=>j.id)])]);
-}).catch(()=>{$('upd').textContent='List load nahi hui. Internet check karke reload kijiye.'});
+const APP_VERSION='6';
+let loadedOnce=false;
+function load(){
+ fetch('jobs.json?t='+Date.now(),{cache:'no-store'}).then(r=>r.json()).then(d=>{
+  const cut=today();cut.setDate(cut.getDate()-90);
+  d.jobs=(d.jobs||[]).filter(j=>{const f=day(j.firstSeen);return !f||f>=cut});
+  data=d;if(!loadedOnce){seenBefore=store.get('pj-seen');loadedOnce=true}head();draw();
+  store.set('pj-seen',[...new Set([...(store.get('pj-seen')||[]),...data.jobs.map(j=>j.id)])]);
+ }).catch(()=>{if(!loadedOnce)$('upd').textContent='List load nahi hui. Internet check karke reload kijiye.'});
+}
+// Auto update: if a newer app version is online, reload by itself
+function checkVersion(){
+ fetch('version.json?t='+Date.now(),{cache:'no-store'}).then(r=>r.ok?r.json():null).then(v=>{
+  if(v&&v.v&&String(v.v)!==APP_VERSION){
+   const k='pj-reloaded-'+v.v;if(sessionStorage.getItem(k))return;try{sessionStorage.setItem(k,'1')}catch(e){}
+   location.reload();
+  }}).catch(()=>{});
+}
+load();checkVersion();
+document.addEventListener('visibilitychange',()=>{if(document.visibilityState==='visible'){load();checkVersion();navigator.serviceWorker?.getRegistration().then(r=>r&&r.update()).catch(()=>{})}});
+setInterval(()=>{if(document.visibilityState==='visible'){load();checkVersion()}},10*60*1000);
 
 // Visit counter (GoatCounter public total)
 setTimeout(()=>fetch('https://jobsinpuranpur.goatcounter.com/counter/TOTAL.json').then(r=>r.ok?r.json():null).then(c=>{if(c&&c.count){const v=$('visits');v.textContent='Total visits: ';const b=document.createElement('b');b.textContent=String(c.count);v.append(b);v.hidden=false}}).catch(()=>{}),1500);
 // Install prompt
-if('serviceWorker' in navigator)navigator.serviceWorker.register('sw.js').catch(()=>{});
+if('serviceWorker' in navigator)navigator.serviceWorker.register('sw.js',{updateViaCache:'none'}).catch(()=>{});
 const standalone=matchMedia('(display-mode: standalone)').matches||navigator.standalone;
 const ios=/iphone|ipad|ipod/i.test(navigator.userAgent);
 let deferred=null;
