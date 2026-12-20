@@ -7,7 +7,7 @@
 <meta name="theme-color" content="#7a1f2b">
 <title>Jobs in Puranpur</title>
 <meta name="claude:search" content="A mobile-style job app listing openings for women in and around a small town, with government, private, teaching, health and work-from-home roles. Viewers search and filter job cards, tap a card for details, and switch between Jobs, Updates and Safety tabs at the bottom. It looks like a maroon and marigold phone app with a top bar and bottom navigation.">
-<meta http-equiv="Content-Security-Policy" content="default-src 'self'; script-src 'self' 'unsafe-inline'; style-src 'self' 'unsafe-inline' https://fonts.googleapis.com; font-src https://fonts.gstatic.com; img-src 'self' data:; connect-src 'self'; manifest-src 'self'; worker-src 'self'; base-uri 'none'; form-action 'none'; object-src 'none'">
+<meta http-equiv="Content-Security-Policy" content="default-src 'self'; script-src 'self' 'unsafe-inline' https://gc.zgo.at; style-src 'self' 'unsafe-inline' https://fonts.googleapis.com; font-src https://fonts.gstatic.com; img-src 'self' data: https://jobsinpuranpur.goatcounter.com; connect-src 'self' https://jobsinpuranpur.goatcounter.com; manifest-src 'self'; worker-src 'self'; base-uri 'none'; form-action 'none'; object-src 'none'">
 <link rel="manifest" href="manifest.webmanifest">
 <link rel="icon" href="icon-192.png">
 <link rel="apple-touch-icon" href="apple-touch-icon.png">
@@ -92,7 +92,7 @@ h2{font-size:24px;margin:4px 0 12px;line-height:1.1}
 .box p{margin:0;font-size:15px}
 .box.red{border:2px solid var(--main)}
 .credit{text-align:center;font-size:14px;color:var(--soft);margin:24px 0 0}
-.credit b{color:var(--link)}
+.credit b,.credit a{color:var(--link)}.credit a{font-weight:700;text-decoration:none}
 nav{position:fixed;bottom:0;left:0;right:0;z-index:6;display:flex;justify-content:center;pointer-events:none}
 .tabs{pointer-events:auto;width:100%;max-width:560px;display:grid;grid-template-columns:repeat(3,1fr);background:var(--card);border-top:1px solid var(--line);
  padding-bottom:env(safe-area-inset-bottom);box-shadow:0 -4px 18px rgba(60,10,20,.08)}
@@ -151,7 +151,7 @@ nav{position:fixed;bottom:0;left:0;right:0;z-index:6;display:flex;justify-conten
 <div class="box"><h3>Aur jobs kahan milengi</h3><p>Dukaan, clinic, parlour aur coaching ki jobs aksar online nahi aati. Amar Ujala aur Dainik Jagran ke Pilibhit page dekhein, ya seedhe jaakar poochhein.</p></div>
 <div class="box"><h3>Yeh app safe hai</h3><p>Is app mein koi login, form ya password nahi hai. Yeh aapse koi jaankari nahi leti aur kisi account se judi nahi hai.</p></div>
 </section>
-<p class="credit">App created by <b>Rajbir Singh Gill</b></p>
+<p class="credit">App created by <b>Rajbir Singh Gill</b><br>Mobile: <a href="tel:+918956527662">+91 8956527662</a></p>
 </main>
 </div>
 
@@ -238,6 +238,8 @@ addEventListener('claude:export',e=>e.detail.setRows('#list',data.jobs.map(j=>({
 const f=store.get('pj-filters');if(f){area=f.area||'';womenOnly=!!f.womenOnly}
 chips();show(location.hash.slice(1));
 fetch('jobs.json',{cache:'no-store'}).then(r=>r.json()).then(d=>{
+ const cut=today();cut.setDate(cut.getDate()-90);
+ d.jobs=(d.jobs||[]).filter(j=>{const f=day(j.firstSeen);return !f||f>=cut});
  data=d;seenBefore=store.get('pj-seen');head();draw();
  store.set('pj-seen',[...new Set([...(seenBefore||[]),...data.jobs.map(j=>j.id)])]);
 }).catch(()=>{$('upd').textContent='List load nahi hui. Internet check karke reload kijiye.'});
@@ -255,5 +257,6 @@ $('instNo').addEventListener('click',()=>{store.set('pj-install-later',Date.now(
 addEventListener('appinstalled',()=>{$('inst').hidden=true});
 }
 </script>
+<script data-goatcounter="https://jobsinpuranpur.goatcounter.com/count" async src="https://gc.zgo.at/count.js"></script>
 </body>
 </html>
