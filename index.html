@@ -1,0 +1,259 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover">
+<meta name="referrer" content="no-referrer">
+<meta name="theme-color" content="#7a1f2b">
+<title>Jobs in Puranpur</title>
+<meta name="claude:search" content="A mobile-style job app listing openings for women in and around a small town, with government, private, teaching, health and work-from-home roles. Viewers search and filter job cards, tap a card for details, and switch between Jobs, Updates and Safety tabs at the bottom. It looks like a maroon and marigold phone app with a top bar and bottom navigation.">
+<meta http-equiv="Content-Security-Policy" content="default-src 'self'; script-src 'self' 'unsafe-inline'; style-src 'self' 'unsafe-inline' https://fonts.googleapis.com; font-src https://fonts.gstatic.com; img-src 'self' data:; connect-src 'self'; manifest-src 'self'; worker-src 'self'; base-uri 'none'; form-action 'none'; object-src 'none'">
+<link rel="manifest" href="manifest.webmanifest">
+<link rel="icon" href="icon-192.png">
+<link rel="apple-touch-icon" href="apple-touch-icon.png">
+<meta name="apple-mobile-web-app-capable" content="yes">
+<meta name="mobile-web-app-capable" content="yes">
+<meta name="apple-mobile-web-app-title" content="Puranpur Jobs">
+<meta name="description" content="Puranpur 262122 aur Pilibhit mein mahilaon ke liye naukriyan. Har subah nayi jobs.">
+<meta property="og:title" content="Jobs in Puranpur">
+<meta property="og:description" content="पूरनपुर की नौकरियाँ, महिलाओं के लिए. Har subah nayi jobs.">
+<meta property="og:image" content="thumb.png">
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link href="https://fonts.googleapis.com/css2?family=Mukta:wght@400;600;800&display=swap" rel="stylesheet">
+<style>
+:root{color-scheme:light dark;
+--bg:light-dark(#f6ecea,#140a0c);--app:light-dark(#fffaf8,#1c0f12);--ink:light-dark(#22161a,#f6ece9);--soft:light-dark(#6b5659,#c4aeab);
+--main:#7a1f2b;--main2:#9b2a39;--on:#fff6ef;--pale:light-dark(#f8e9e4,#2b171b);--line:light-dark(#efdcd7,#38201f);
+--acc:#f2a900;--card:light-dark(#ffffff,#24141a);--warn:light-dark(#9a5b00,#ffc861);--link:light-dark(#7a1f2b,#f2a900)}
+:root[data-theme=light]{color-scheme:light}:root[data-theme=dark]{color-scheme:dark}
+*{box-sizing:border-box;min-width:0;-webkit-tap-highlight-color:transparent}
+html,body{margin:0;height:100%}
+body{background:var(--bg);color:var(--ink);font:16px/1.5 Mukta,"Noto Sans",system-ui,sans-serif;overflow-x:clip}
+.app{max-width:560px;margin:0 auto;min-height:100%;background:var(--app);display:flex;flex-direction:column;box-shadow:0 0 40px rgba(60,10,20,.12)}
+.bar{position:sticky;top:0;z-index:5;background:var(--main);color:var(--on);display:flex;align-items:center;gap:12px;
+ padding:12px max(16px,env(safe-area-inset-right)) 12px max(16px,env(safe-area-inset-left));padding-top:max(12px,env(safe-area-inset-top))}
+.logo{width:44px;height:44px;flex:none;border-radius:12px;background:var(--acc);display:grid;place-items:center}
+.bar h1{margin:0;font-size:24px;line-height:1.05;font-weight:800}
+.bar p{margin:2px 0 0;font-size:13px;opacity:.85}
+.hero{background:var(--main);color:var(--on);padding:4px 16px 22px;border-radius:0 0 26px 26px}
+.hero .hi{margin:0 0 14px;font-size:16px;opacity:.92}
+.stats{display:grid;grid-template-columns:repeat(4,minmax(0,1fr));gap:8px}
+.st{background:var(--main2);border-radius:14px;padding:10px 8px;text-align:center}
+.st b{display:block;font-size:26px;line-height:1;font-weight:800}
+.st.hot b{color:var(--acc)}
+.st span{display:block;font-size:13px;line-height:1.2;margin-top:4px;opacity:.92}
+.upd{margin:12px 0 0;font-size:13px;opacity:.8}
+.news{margin:14px 16px 0;background:var(--acc);color:#2a1a00;border-radius:14px;padding:10px 14px;font-weight:600}
+main{flex:1;padding:14px 16px 100px}
+.view[hidden]{display:none}
+.search{display:flex;align-items:center;gap:8px;background:var(--card);border:2px solid var(--line);border-radius:14px;padding:0 12px}
+.search input{flex:1;border:0;background:none;color:var(--ink);font:inherit;font-size:16px;min-height:48px;outline:none}
+.search:focus-within{border-color:var(--acc)}
+.chips{display:flex;gap:8px;overflow-x:auto;scrollbar-width:none;margin:12px -16px 0;padding:0 16px 4px}
+.chips::-webkit-scrollbar{display:none}
+button{font:inherit;cursor:pointer;color:inherit}
+.chip{flex:none;font-size:15px;min-height:40px;padding:6px 14px;border-radius:999px;border:1.5px solid var(--line);background:var(--card)}
+.chip[aria-pressed=true]{background:var(--main);border-color:var(--main);color:var(--on)}
+button:focus-visible,a:focus-visible,select:focus-visible{outline:3px solid var(--acc);outline-offset:2px}
+.sub{display:flex;gap:8px;margin-top:8px}
+select{flex:1;font:inherit;font-size:16px;min-height:44px;padding:6px 10px;border:1.5px solid var(--line);border-radius:12px;background:var(--card);color:var(--ink)}
+.count{font-size:14px;color:var(--soft);margin:14px 2px 8px}
+.list{display:flex;flex-direction:column;gap:12px}
+.job{background:var(--card);border:1px solid var(--line);border-radius:18px;overflow:hidden;box-shadow:0 2px 10px rgba(60,10,20,.06)}
+.job.closed{opacity:.6}
+.top{all:unset;box-sizing:border-box;display:grid;grid-template-columns:44px minmax(0,1fr) 20px;gap:12px;align-items:start;width:100%;padding:14px;cursor:pointer}
+.top:focus-visible{outline:3px solid var(--acc);outline-offset:-3px;border-radius:18px}
+.ic{width:44px;height:44px;border-radius:12px;display:grid;place-items:center;font-weight:800;font-size:18px;color:var(--on);background:var(--main)}
+.t{display:block;font-weight:700;font-size:18px;line-height:1.25}
+.emp{display:block;margin:2px 0 0;color:var(--soft);font-size:14px}
+.meta{display:flex;flex-wrap:wrap;gap:6px;margin-top:8px}
+.tag{font-size:13px;font-weight:600;padding:1px 9px;border-radius:999px;background:var(--pale)}
+.tag.new{background:var(--acc);color:#2a1a00}
+.tag.wo{background:var(--main);color:var(--on)}
+.tag.ver{background:none;border:1px dashed var(--warn);color:var(--warn)}
+.tag.due{background:none;border:1px solid var(--warn);color:var(--warn)}
+.tag.cl{background:none;border:1px solid var(--soft);color:var(--soft)}
+.pay{display:block;margin:8px 0 0;font-weight:700;font-size:15px}
+.chev{transition:transform .2s;margin-top:12px;color:var(--soft)}
+.job.open .chev{transform:rotate(180deg)}
+.more{display:none;padding:0 14px 14px 70px}
+.job.open .more{display:block}
+dl{margin:0;display:grid;grid-template-columns:6.5em minmax(0,1fr);gap:4px 10px;font-size:15px}
+dt{color:var(--soft)}dd{margin:0}
+.go{display:flex;align-items:center;justify-content:center;margin-top:12px;min-height:46px;border-radius:12px;background:var(--main);color:var(--on);font-weight:700;text-decoration:none}
+.empty{padding:30px 16px;text-align:center;color:var(--soft);border:2px dashed var(--line);border-radius:18px}
+h2{font-size:24px;margin:4px 0 12px;line-height:1.1}
+.log{list-style:none;padding:0;border-left:3px solid var(--acc);margin:0 0 0 6px}
+.log li{position:relative;padding:0 0 18px 18px}
+.log li::before{content:"";position:absolute;left:-9px;top:6px;width:15px;height:15px;border-radius:50%;background:var(--main);border:3px solid var(--app)}
+.log time{display:block;font-weight:800;color:var(--link)}
+.box{background:var(--card);border:1px solid var(--line);border-radius:18px;padding:14px 16px;margin-bottom:12px}
+.box h3{margin:0 0 4px;font-size:17px}
+.box p{margin:0;font-size:15px}
+.box.red{border:2px solid var(--main)}
+.credit{text-align:center;font-size:14px;color:var(--soft);margin:24px 0 0}
+.credit b{color:var(--link)}
+nav{position:fixed;bottom:0;left:0;right:0;z-index:6;display:flex;justify-content:center;pointer-events:none}
+.tabs{pointer-events:auto;width:100%;max-width:560px;display:grid;grid-template-columns:repeat(3,1fr);background:var(--card);border-top:1px solid var(--line);
+ padding-bottom:env(safe-area-inset-bottom);box-shadow:0 -4px 18px rgba(60,10,20,.08)}
+.tab{border:0;background:none;min-height:62px;display:flex;flex-direction:column;align-items:center;justify-content:center;gap:2px;font-size:13px;font-weight:600;color:var(--soft);position:relative}
+.tab svg{width:24px;height:24px}
+.tab[aria-current=page]{color:var(--link)}
+.tab .dot{position:absolute;top:8px;left:calc(50% + 8px);min-width:18px;height:18px;padding:0 5px;border-radius:9px;background:var(--acc);color:#2a1a00;font-size:12px;line-height:18px}
+.inst{position:fixed;left:0;right:0;bottom:0;z-index:9;display:flex;justify-content:center;padding:0 12px calc(74px + env(safe-area-inset-bottom))}
+.inst[hidden]{display:none}
+.sheet{width:100%;max-width:536px;background:var(--card);border:2px solid var(--acc);border-radius:20px;padding:14px;display:grid;grid-template-columns:52px minmax(0,1fr);gap:12px;box-shadow:0 12px 40px rgba(40,5,10,.35)}
+.sheet img{width:52px;height:52px;border-radius:14px}
+.sheet b{display:block;font-size:17px}.sheet p{margin:2px 0 0;font-size:14px;color:var(--soft)}
+.sheet .row{grid-column:1/-1;display:flex;gap:8px}
+.sheet .row button{flex:1;min-height:46px;border-radius:12px;font-weight:700;border:0}
+.yes{background:var(--main);color:var(--on)}.no{background:var(--pale)}
+@media(prefers-reduced-motion:reduce){.chev{transition:none}}
+</style>
+</head>
+<body>
+<div class="app">
+<header class="bar">
+<div class="logo" aria-hidden="true"><svg width="26" height="26" viewBox="0 0 24 24" fill="none" stroke="#5a1520" stroke-width="2.2" stroke-linecap="round" stroke-linejoin="round"><rect x="3" y="7" width="18" height="13" rx="2.5"/><path d="M9 7V5.5A1.5 1.5 0 0 1 10.5 4h3A1.5 1.5 0 0 1 15 5.5V7"/><path d="M3 12.5h18"/></svg></div>
+<div><h1>Jobs in Puranpur</h1><p>पूरनपुर की नौकरियाँ, महिलाओं के लिए</p></div>
+</header>
+<section class="hero">
+<p class="hi">Puranpur 262122, Pilibhit aur aas-paas ki jobs</p>
+<div class="stats" id="stats"></div>
+<p class="upd" id="upd">Loading…</p>
+</section>
+<div class="news" id="news" hidden></div>
+
+<main>
+<section class="view" id="v-jobs">
+<label class="search"><svg width="20" height="20" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" aria-hidden="true"><circle cx="11" cy="11" r="7"/><path d="m20 20-3.5-3.5"/></svg>
+<input type="search" id="q" placeholder="Job, company ya jagah khojein" aria-label="Search jobs"></label>
+<div class="chips" id="areas"></div>
+<div class="sub">
+<select id="kind" aria-label="Type of work"><option value="">All types</option><option>Government</option><option>Private</option><option>Teaching</option><option>Health</option><option>Factory</option><option>Home</option></select>
+<select id="status" aria-label="Status"><option value="open">Open jobs</option><option value="">Open + closed</option><option value="closed">Closed only</option></select>
+</div>
+<p class="count" id="count"></p>
+<div class="list" id="list"></div>
+</section>
+
+<section class="view" id="v-updates" hidden>
+<h2>Kya naya hai</h2>
+<ul class="log" id="log"></ul>
+<p class="credit">List har subah check hoti hai.</p>
+</section>
+
+<section class="view" id="v-safety" hidden>
+<h2>Savdhaan rahein</h2>
+<div class="box red"><h3>Job ke liye kabhi paise na dein</h3><p>Asli company registration ya interview ke liye fees nahi maangti.</p></div>
+<div id="warn"></div>
+<div class="box"><h3>"Check first" wali jobs</h3><p>Yeh listing sites se aayi hain jo purani ya galat ho sakti hain. Jaane se pehle phone karke confirm karein.</p></div>
+<div class="box"><h3>Aur jobs kahan milengi</h3><p>Dukaan, clinic, parlour aur coaching ki jobs aksar online nahi aati. Amar Ujala aur Dainik Jagran ke Pilibhit page dekhein, ya seedhe jaakar poochhein.</p></div>
+<div class="box"><h3>Yeh app safe hai</h3><p>Is app mein koi login, form ya password nahi hai. Yeh aapse koi jaankari nahi leti aur kisi account se judi nahi hai.</p></div>
+</section>
+<p class="credit">App created by <b>Rajbir Singh Gill</b></p>
+</main>
+</div>
+
+<div class="inst" id="inst" hidden><div class="sheet"><img src="icon-192.png" alt=""><div><b>Jobs in Puranpur app install karein</b><p id="instTxt">Home screen par icon aayega, app seedha khulegi.</p></div>
+<div class="row"><button type="button" class="yes" id="instYes">Install Now</button><button type="button" class="no" id="instNo">Baad mein</button></div></div></div>
+<nav><div class="tabs">
+<button class="tab" data-v="jobs" type="button"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" aria-hidden="true"><rect x="3" y="7" width="18" height="13" rx="2.5"/><path d="M9 7V5.5A1.5 1.5 0 0 1 10.5 4h3A1.5 1.5 0 0 1 15 5.5V7"/></svg>Jobs</button>
+<button class="tab" data-v="updates" type="button"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" aria-hidden="true"><path d="M6 8a6 6 0 0 1 12 0c0 7 3 8 3 8H3s3-1 3-8"/><path d="M10 20a2 2 0 0 0 4 0"/></svg>Updates<span class="dot" id="dot" hidden></span></button>
+<button class="tab" data-v="safety" type="button"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" aria-hidden="true"><path d="M12 3 4 6v6c0 5 3.5 8 8 9 4.5-1 8-4 8-9V6z"/><path d="m9 12 2 2 4-4"/></svg>Safety</button>
+</div></nav>
+
+<script>
+{
+const $=id=>document.getElementById(id);
+const esc=s=>String(s??'').replace(/[&<>"']/g,c=>({'&':'&amp;','<':'&lt;','>':'&gt;','"':'&quot;',"'":'&#39;'}[c]));
+const day=s=>{if(!s)return null;const[y,m,d]=String(s).split('-').map(Number);return y?new Date(y,m-1,d):null};
+const today=()=>{const t=new Date();return new Date(t.getFullYear(),t.getMonth(),t.getDate())};
+const fmt=s=>{const d=day(s);return d?d.toLocaleDateString('en-IN',{day:'numeric',month:'short',year:'numeric'}):''};
+const daysTo=s=>{const d=day(s);return d?Math.round((d-today())/864e5):null};
+const safeUrl=u=>/^https:\/\/[^\s"'<>]+$/.test(u||'')?u:'';
+const AREAS=[['','Sab jagah'],['Puranpur','Puranpur'],['Pilibhit','Pilibhit'],['Nearby','Aas-paas'],['UP','Poora UP'],['Home','Ghar se'],['wo','Sirf mahila']];
+const store={get(k){try{return JSON.parse(localStorage.getItem(k))}catch(e){return null}},set(k,v){try{localStorage.setItem(k,JSON.stringify(v))}catch(e){}}};
+let data={jobs:[],log:[],warnings:[]},area='',womenOnly=false,seenBefore=null;
+const opened=new Set();
+
+const isOpen=j=>{if(j.status==='closed')return false;const n=daysTo(j.lastDate);return n===null||n>=0};
+const isNew=j=>{const u=day(data.updated),f=day(j.firstSeen);return !!(u&&f&&(u-f)/864e5<=7)};
+const newToMe=j=>!!(seenBefore&&!seenBefore.includes(j.id));
+
+function chips(){
+ $('areas').innerHTML=AREAS.map(([v,l])=>`<button type="button" class="chip" data-a="${v}" aria-pressed="${v==='wo'?womenOnly:area===v}">${l}</button>`).join('');
+}
+function card(j){
+ const open=isOpen(j),n=daysTo(j.lastDate),url=safeUrl(j.source),ex=opened.has(j.id);
+ const tags=[(newToMe(j)||isNew(j))&&open?'<span class="tag new">New</span>':'',
+  j.women==='Women only'?'<span class="tag wo">Sirf mahila</span>':'',
+  open&&n!==null&&n<=14?`<span class="tag due">${n===0?'Aaj last date':n+' din baaki'}</span>`:'',
+  j.verify?'<span class="tag ver">Check first</span>':'',!open?'<span class="tag cl">Closed</span>':'',
+  `<span class="tag">${esc(j.kind)}</span>`].join('');
+ const ini=esc((j.employer||'?').trim().charAt(0).toUpperCase());
+ return `<article class="job${open?'':' closed'}${ex?' open':''}" data-id="${esc(j.id)}">
+ <button class="top" type="button" aria-expanded="${ex}"><span class="ic" aria-hidden="true">${ini}</span>
+ <span><span class="t">${esc(j.role)}</span><span class="emp">${esc(j.employer)} · ${esc(j.place)}</span><span class="meta">${tags}</span><span class="pay">${esc(j.salary)}</span></span>
+ <svg class="chev" width="20" height="20" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.4" aria-hidden="true"><path d="m6 9 6 6 6-6"/></svg></button>
+ <div class="more"><dl><dt>Yogyata</dt><dd>${esc(j.qual)}</dd><dt>Apply kaise</dt><dd>${esc(j.apply)}</dd>
+ <dt>Last date</dt><dd>${j.lastDate?esc(fmt(j.lastDate)):'Nahi di gayi'}</dd><dt>Kaun</dt><dd>${esc(j.women)}</dd><dt>Pehli baar</dt><dd>${esc(fmt(j.firstSeen))}</dd></dl>
+ ${url?`<a class="go" href="${esc(url)}" target="_blank" rel="noopener noreferrer">${esc(j.sourceName)} par dekhein</a>`:''}</div></article>`;
+}
+function draw(){
+ const q=$('q').value.trim().toLowerCase(),kind=$('kind').value,st=$('status').value;
+ const rows=data.jobs.filter(j=>{const o=isOpen(j);
+  if(st==='open'&&!o)return false;if(st==='closed'&&o)return false;
+  if(area&&j.area!==area)return false;if(kind&&j.kind!==kind)return false;
+  if(womenOnly&&j.women!=='Women only')return false;
+  return !q||(j.role+' '+j.employer+' '+j.place+' '+j.qual).toLowerCase().includes(q)})
+  .sort((a,b)=>(isOpen(b)-isOpen(a))||(newToMe(b)-newToMe(a))||(isNew(b)-isNew(a))||((a.area==='Puranpur'?0:1)-(b.area==='Puranpur'?0:1)));
+ $('count').textContent=`${rows.length} jobs dikh rahi hain (kul ${data.jobs.length})`;
+ $('list').innerHTML=rows.length?rows.map(card).join(''):'<div class="empty">Koi job nahi mili. "Sab jagah" chuniye ya search saaf kijiye.</div>';
+}
+function head(){
+ const open=data.jobs.filter(isOpen),soon=open.filter(j=>{const n=daysTo(j.lastDate);return n!==null&&n<=14}),fresh=open.filter(isNew);
+ $('stats').innerHTML=[[open.length,'Open jobs',''],[open.filter(j=>j.area==='Puranpur').length,'Puranpur mein',''],[fresh.length,'Is hafte nayi','hot'],[soon.length,'Jaldi band',soon.length?'hot':'']]
+  .map(([b,s,c])=>`<div class="st ${c}"><b>${b}</b><span>${s}</span></div>`).join('');
+ $('upd').textContent=`List last checked: ${fmt(data.updated)}`;
+ const mine=seenBefore?data.jobs.filter(j=>newToMe(j)&&isOpen(j)).length:0;
+ if(mine){$('news').hidden=false;$('news').textContent=`Aapki pichhli visit ke baad ${mine} nayi job${mine>1?'s':''} aayi hain. Woh "New" mark hain aur sabse upar hain.`;$('dot').hidden=false;$('dot').textContent=mine}
+ $('log').innerHTML=[...(data.log||[])].sort((a,b)=>String(b.date).localeCompare(String(a.date))).map(l=>`<li><time>${esc(fmt(l.date))}</time>${esc(l.text)}</li>`).join('');
+ $('warn').innerHTML=(data.warnings||[]).map(w=>`<div class="box"><p>${esc(w)}</p></div>`).join('');
+}
+function show(v){
+ if(!['jobs','updates','safety'].includes(v))v='jobs';
+ for(const s of['jobs','updates','safety'])$('v-'+s).hidden=s!==v;
+ document.querySelectorAll('.tab').forEach(t=>{if(t.dataset.v===v)t.setAttribute('aria-current','page');else t.removeAttribute('aria-current')});
+ if(v==='updates')$('dot').hidden=true;
+}
+document.querySelector('.tabs').addEventListener('click',e=>{const b=e.target.closest('.tab');if(!b)return;location.hash=b.dataset.v;show(b.dataset.v);scrollTo(0,0)});
+addEventListener('hashchange',()=>show(location.hash.slice(1)));
+$('areas').addEventListener('click',e=>{const b=e.target.closest('.chip');if(!b)return;if(b.dataset.a==='wo')womenOnly=!womenOnly;else area=b.dataset.a;chips();draw();store.set('pj-filters',{area,womenOnly})});
+$('list').addEventListener('click',e=>{const b=e.target.closest('.top');if(!b)return;const a=b.closest('.job'),id=a.dataset.id;
+ if(opened.has(id))opened.delete(id);else opened.add(id);a.classList.toggle('open');b.setAttribute('aria-expanded',String(opened.has(id)))});
+for(const id of['q','kind','status'])$(id).addEventListener('input',draw);
+addEventListener('claude:export',e=>e.detail.setRows('#list',data.jobs.map(j=>({Role:j.role,Employer:j.employer,Place:j.place,Type:j.kind,Salary:j.salary,Qualification:j.qual,'How to apply':j.apply,'Last date':j.lastDate,Who:j.women,Status:isOpen(j)?'Open':'Closed','Check first':j.verify?'Yes':'',Source:j.source,'First seen':j.firstSeen}))));
+
+const f=store.get('pj-filters');if(f){area=f.area||'';womenOnly=!!f.womenOnly}
+chips();show(location.hash.slice(1));
+fetch('jobs.json',{cache:'no-store'}).then(r=>r.json()).then(d=>{
+ data=d;seenBefore=store.get('pj-seen');head();draw();
+ store.set('pj-seen',[...new Set([...(seenBefore||[]),...data.jobs.map(j=>j.id)])]);
+}).catch(()=>{$('upd').textContent='List load nahi hui. Internet check karke reload kijiye.'});
+
+// Install prompt
+if('serviceWorker' in navigator)navigator.serviceWorker.register('sw.js').catch(()=>{});
+const standalone=matchMedia('(display-mode: standalone)').matches||navigator.standalone;
+const ios=/iphone|ipad|ipod/i.test(navigator.userAgent);
+let deferred=null;
+const later=()=>{const t=store.get('pj-install-later');return t&&Date.now()-t<3*864e5};
+addEventListener('beforeinstallprompt',e=>{e.preventDefault();deferred=e;if(!standalone&&!later())$('inst').hidden=false});
+if(ios&&!standalone&&!later()){$('instTxt').textContent='iPhone par: neeche Share button dabaiye, phir "Add to Home Screen" chuniye.';$('instYes').textContent='Samajh gaye';$('inst').hidden=false}
+$('instYes').addEventListener('click',async()=>{if(deferred){deferred.prompt();try{await deferred.userChoice}catch(e){}deferred=null}$('inst').hidden=true});
+$('instNo').addEventListener('click',()=>{store.set('pj-install-later',Date.now());$('inst').hidden=true});
+addEventListener('appinstalled',()=>{$('inst').hidden=true});
+}
+</script>
+</body>
+</html>
