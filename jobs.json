@@ -8,6 +8,10 @@
   {
    "date": "2026-12-20",
    "text": "Second check with new keywords (Hindi and English, plus public Facebook/Instagram posts): 3 new jobs added, now 23 in total. Facebook pages block outside access, so posts there can't be read. Quikr ads skipped as likely fake. Evening check: 6 more jobs from Freshersworld, now 29 in total. Night check: 2 more from Job Hai, now 31 in total."
+  },
+  {
+   "date": "2026-12-21",
+   "text": "2 new jobs added (Paytm in Puranpur, a decoration job in Pilibhit). Now 33 in total."
   }
  ],
  "jobs": [
@@ -598,6 +602,44 @@
    "source": "https://www.jobhai.com/jobs-in-pilibhit-cty",
    "sourceName": "Job Hai",
    "firstSeen": "2026-12-20",
+   "lastSeen": "2026-12-21"
+  },
+  {
+   "id": "paytm-jasm-qr-puranpur",
+   "role": "Junior Assistant Sales Manager (QR Payments)",
+   "employer": "Paytm",
+   "place": "Puranpur",
+   "area": "Puranpur",
+   "kind": "Private",
+   "salary": "Not disclosed",
+   "qual": "Not clear",
+   "apply": "Job Hai app",
+   "lastDate": "",
+   "status": "open",
+   "women": "Open to all",
+   "verify": false,
+   "source": "https://www.jobhai.com/jobs-in-pilibhit-for-female-ftypj",
+   "sourceName": "Job Hai",
+   "firstSeen": "2026-12-21",
+   "lastSeen": "2026-12-21"
+  },
+  {
+   "id": "olx-decoration-joshitola",
+   "role": "Decoration business helper",
+   "employer": "Not named (OLX ad)",
+   "place": "Mohalla Joshi Tola, Pilibhit",
+   "area": "Pilibhit",
+   "kind": "Private",
+   "salary": "₹6,000–9,000 a month",
+   "qual": "Not stated",
+   "apply": "Reply on the OLX ad",
+   "lastDate": "",
+   "status": "open",
+   "women": "Not stated",
+   "verify": true,
+   "source": "https://www.olx.in/item/other-jobs-c65-full-time-in-mohalla-joshi-tola-pilibhit-iid-1864911649",
+   "sourceName": "OLX",
+   "firstSeen": "2026-12-21",
    "lastSeen": "2026-12-21"
   }
  ],
