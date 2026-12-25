@@ -12,6 +12,10 @@
   {
    "date": "2026-12-21",
    "text": "2 new jobs added (Paytm in Puranpur, a decoration job in Pilibhit). Now 33 in total."
+  },
+  {
+   "date": "2026-12-25",
+   "text": "1 new job added: Housekeeping Supervisor at Sundarvan Farms, Kalinagar (Job Hai). Now 34 in total."
   }
  ],
  "jobs": [
@@ -641,6 +645,25 @@
    "sourceName": "OLX",
    "firstSeen": "2026-12-21",
    "lastSeen": "2026-12-21"
+  },
+  {
+   "id": "jobhai-sundarvan-housekeeping",
+   "role": "Housekeeping Supervisor",
+   "employer": "Sundarvan Farms And Retreat",
+   "place": "Kalinagar, Pilibhit",
+   "area": "Nearby",
+   "kind": "Private",
+   "salary": "₹12,000–15,000 a month (meals, medical may be given)",
+   "qual": "Graduate, 3–6 years housekeeping experience",
+   "apply": "Apply on Job Hai",
+   "lastDate": "",
+   "status": "open",
+   "women": "Open to all",
+   "verify": false,
+   "source": "https://www.jobhai.com/housekeeping-housekeeping-supervisor-job-in-sundarvan-farms-and-retreat-kalinagar-pilibhit-3-to-6-plus-years-1798101946-8891951-jid",
+   "sourceName": "Job Hai",
+   "firstSeen": "2026-12-25",
+   "lastSeen": "2026-12-25"
   }
  ],
  "warnings": [
