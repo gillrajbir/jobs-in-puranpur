@@ -16,6 +16,10 @@
   {
    "date": "2026-12-25",
    "text": "1 new job added: Housekeeping Supervisor at Sundarvan Farms, Kalinagar (Job Hai). Now 34 in total."
+  },
+  {
+   "date": "2026-12-26",
+   "text": "1 new job added: Indian Cook at Alik Global, Joshi Tola, Pilibhit (Job Hai, women's list). Now 35 in total."
   }
  ],
  "jobs": [
@@ -664,6 +668,25 @@
    "sourceName": "Job Hai",
    "firstSeen": "2026-12-25",
    "lastSeen": "2026-12-25"
+  },
+  {
+   "id": "jobhai-alik-cook",
+   "role": "Indian Cook",
+   "employer": "Alik Global",
+   "place": "Mohalla Joshi Tola, Pilibhit",
+   "area": "Pilibhit",
+   "kind": "Private",
+   "salary": "₹4,000–5,000 a month",
+   "qual": "Below 10th, 2–5 years cooking experience",
+   "apply": "Apply on Job Hai",
+   "lastDate": "",
+   "status": "open",
+   "women": "Open to all",
+   "verify": false,
+   "source": "https://www.jobhai.com/cook-chef-indian-cook-job-in-alik-global-mohalla-joshi-tola-pilibhit-2-to-5-years-1791025602-8448311-jid",
+   "sourceName": "Job Hai",
+   "firstSeen": "2026-12-26",
+   "lastSeen": "2026-12-26"
   }
  ],
  "warnings": [
