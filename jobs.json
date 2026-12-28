@@ -20,6 +20,10 @@
   {
    "date": "2026-12-26",
    "text": "1 new job added: Indian Cook at Alik Global, Joshi Tola, Pilibhit (Job Hai, women's list). Now 35 in total."
+  },
+  {
+   "date": "2026-12-28",
+   "text": "1 new job added: stone mala finishing work for women in Khatima (OLX, check before going). Now 36 in total."
   }
  ],
  "jobs": [
@@ -687,6 +691,25 @@
    "sourceName": "Job Hai",
    "firstSeen": "2026-12-26",
    "lastSeen": "2026-12-26"
+  },
+  {
+   "id": "olx-khatima-mala-finishing",
+   "role": "Stone mala finishing work (women only)",
+   "employer": "Not named (individual OLX ad)",
+   "place": "Maholiya, Khatima (Uttarakhand)",
+   "area": "Nearby",
+   "kind": "Home",
+   "salary": "₹12,000 a month (ad says ₹15,000–20,000 possible by work done)",
+   "qual": "Not stated; 1–2 days learning offered",
+   "apply": "Reply on the OLX ad",
+   "lastDate": "",
+   "status": "open",
+   "women": "Women only",
+   "verify": true,
+   "source": "https://www.olx.in/item/other-jobs-c65-full-time-in-maholiya-khatima-iid-1865453324",
+   "sourceName": "OLX",
+   "firstSeen": "2026-12-28",
+   "lastSeen": "2026-12-28"
   }
  ],
  "warnings": [
